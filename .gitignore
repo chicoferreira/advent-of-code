@@ -1,0 +1,3 @@
+/target
+src/solutions/*/data/inputs/
+.env

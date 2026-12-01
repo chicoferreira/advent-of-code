@@ -1,3 +1,5 @@
 # Advent of Code
 
 Solutions for [Advent of Code](https://adventofcode.com) in Rust.
+
+- [2023](src/solutions/year2023)
